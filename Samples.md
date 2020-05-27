@@ -26,3 +26,31 @@ Prefix: `root://cmseos.fnal.gov//store/user/lpcsusyhad/SVJ2017/boosted/gensample
   (   5 files, ~96673   evts total,  19335 +/- 133  evts/file)
 - **Mar25s-channel_mMed-650_mDark-20_rinv-0_alpha-peak_HT400_13TeV-madgraphMLM-pythia8**  
   (   2 files, ~77213   evts total,  38606 +/- 134  evts/file)
+
+
+### Flat ntuples of the GEN level files above
+
+These are single-file flat ntuples of the dataset above, analyzed with [the softdrop analyzer](https://github.com/boostedsvj/SVJAnalyzers-SoftdropAnalyzer/blob/master/python/AnalyzeSoftdrop.py).
+
+These files contain also the dark quarks, dark hadrons, and final Z' decay products, so they can be used to make substructure plots.
+
+prefix: `root://cmseos.fnal.gov//store/user/klijnsma/semivis/flatntuple_Apr30`
+
+- **merged_Mar25s-channel_mMed-150_mDark-20_rinv-0_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (27495 evts)
+- **merged_Mar25s-channel_mMed-250_mDark-20_rinv-0.3_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (96612 evts)
+- **merged_Mar25s-channel_mMed-250_mDark-20_rinv-0_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (95442 evts)
+- **merged_Mar25s-channel_mMed-450_mDark-20_rinv-0.3_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (98136 evts)
+- **merged_Mar25s-channel_mMed-450_mDark-20_rinv-0_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (87073 evts)
+- **merged_Mar25s-channel_mMed-50_mDark-20_rinv-0.3_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (19309 evts)
+- **merged_Mar25s-channel_mMed-50_mDark-20_rinv-0_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (33386 evts)
+- **merged_Mar25s-channel_mMed-650_mDark-20_rinv-0.3_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (96673 evts)
+- **merged_Mar25s-channel_mMed-650_mDark-20_rinv-0_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
+  (77213 evts)
