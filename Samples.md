@@ -65,7 +65,7 @@ prefix: `root://cmseos.fnal.gov//store/user/klijnsma/semivis/flatntuple_Apr30`
 
 ## Background
 
-### Flat ntuples with treemaker, including AK15 jets
+### Flat ntuples of miniAOD with TreeMaker, including AK15 jets
 
 These samples contain ntuples of only the first 50 files of each background. Some backgrounds failed (even after resubmission), but the main ones made it through. Total disk usage for this is 386.12 GB.
 
