@@ -59,9 +59,30 @@ prefix: `root://cmseos.fnal.gov//store/user/klijnsma/semivis/flatntuple_Apr30`
 - **merged_Mar25s-channel_mMed-650_mDark-20_rinv-0_alpha-peak_HT400_13TeV-madgraphMLM-pythia8.root**  
   (77213 evts)
 
+### MINIAOD samples with mMed = 300, mDark = 10, ~1M events, rinv scan
 
+Prefix: `root://cmseos.fnal.gov//store/user/lpcsusyhad/chpapage/mZprime300_mDark10/`
 
-
+- **rinv0p01/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.01_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p1/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.1_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p2/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.2_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p3/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.3_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p4/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.4_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p5/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.5_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p6/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.6_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p7/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.7_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p8/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.8_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
+- **rinv0p9/MINIAOD/step4_MINIAOD_s-channel_mMed-300_mDark-10_rinv-0.9_alpha-0.2_13TeV-madgraphMLM-pythia8_n-1000_part-*.root**  
+  ( 1000 files, 824289 evts total,    ~824  evts/file)
 
 ## Background
 
